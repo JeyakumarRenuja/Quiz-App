@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THINKNOW Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH / LOGIN & SIGNUP -->
+<div id="auth-container">
+  <div class="auth-header">
+    <svg viewBox="0 0 90 54">
+      <path fill="#fff" d="M36,53c0,0-14.2-2.8-21.1-12.5S1.6,18.6,3.7,15.2s12.2-3,24.5,6.5S47,29.5,47,29.5S13.1,8,37.5,1.4
+        c0,0,11.2,6.9,22.5,26.6S64,56,36,53z"/>
+      <ellipse fill="#fff" cx="67" cy="12" rx="12" ry="9"/>
+    </svg>
+    <span>THINKNOW</span>
+  </div>
+
+  <div class="auth-tabs">
+    <button class="auth-tab-btn active" id="tab-login">Login</button>
+    <button class="auth-tab-btn" id="tab-signup">Sign Up</button>
+  </div>
+
+  <div id="panel-login">
+    <div class="auth-title">Welcome back!</div>
+    <form class="auth-form" id="loginForm">
+      <label for="login-username">Username</label>
+      <input id="login-username" autocomplete="username" maxlength="20" type="text" placeholder="Enter username">
+      <label for="login-password">Password</label>
+      <input id="login-password" autocomplete="current-password" maxlength="24" type="password" placeholder="Enter password">
+      <div class="auth-error" id="login-error"></div>
+      <button type="submit" class="auth-action-btn">Login</button>
+    </form>
+  </div>
+
+  <div id="panel-signup" style="display:none;">
+    <div class="auth-title">Create Account</div>
+    <form class="auth-form" id="signupForm">
+      <label for="signup-username">Username</label>
+      <input id="signup-username" maxlength="20" autocomplete="username" type="text" placeholder="Choose a username">
+      <label for="signup-password">Password</label>
+      <input id="signup-password" maxlength="24" autocomplete="new-password" type="password" placeholder="Create a password">
+      <label for="signup-confirm">Confirm Password</label>
+      <input id="signup-confirm" maxlength="24" autocomplete="new-password" type="password" placeholder="Confirm your password">
+      <div class="auth-error" id="signup-error"></div>
+      <div class="auth-success" id="signup-success"></div>
+      <button type="submit" class="auth-action-btn">Create Account</button>
+    </form>
+  </div>
+</div>
+
+<!-- QUIZ PAGE -->
+<div id="quiz-container" style="display:none;">
+  <div class="card-quiz">
+    <div class="quiz-header">
+      <div><span>THINKNOW Quiz</span></div>
+      <div class="quiz-timer" id="quiz-timer">15s</div>
+    </div>
+    <div class="quiz-progress" id="quiz-progress"></div>
+    <div class="quiz-q" id="quiz-question"></div>
+    <div class="quiz-answers" id="quiz-answers"></div>
+    <div class="quiz-nav">
+      <button class="auth-action-btn" id="prevBtn">Back</button>
+      <button class="auth-action-btn" id="nextBtn">Next</button>
+    </div>
+    <button class="finish-btn" id="finishBtn" style="display:none;">Finish &amp; Review</button>
+  </div>
+</div>
+
+<!-- REVIEW PAGE -->
+<div id="review-container" style="display:none;">
+  <div class="card-review">
+    <div class="review-title">Answer Review</div>
+    <ul class="review-list" id="review-list"></ul>
+    <button class="finish-btn" id="submitBtn" style="margin-top:11px;">Submit Quiz</button>
+  </div>
+</div>
+
+<!-- SCORE PAGE -->
+<div id="score-container" style="display:none;">
+  <div class="score-card">
+    <div class="score-congrats">🎉 Congratulations! 🎉</div>
+    <div class="score-points" id="score-points"></div>
+    <div class="score-btns">
+      <button class="breakdown-btn" id="breakdownBtn">Breakdown the Answers</button>
+      <button class="done-btn" id="restartBtn">Restart Quiz</button>
+    </div>
+    <div id="breakdownList" style="display:none;"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

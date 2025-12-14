@@ -1,0 +1,12 @@
+[
+    {"question": "What is the capital of France?", "choices": ["London", "Berlin", "Paris", "Madrid"], "answer": 2 },
+    {"question": "Chemical symbol for water?", "choices": ["H2O", "O2", "HO", "CO2"], "answer": 0 },
+    {"question": "Which planet is known as the Red Planet?", "choices": ["Venus", "Mars", "Jupiter", "Saturn"], "answer": 1 },
+    {"question": "Largest ocean?", "choices": ["Atlantic", "Arctic", "Indian", "Pacific"], "answer": 3 },
+    {"question": "Who wrote 'Romeo & Juliet'?", "choices": ["Dickens", "Shakespeare", "Orwell", "Rowling"], "answer": 1 },
+    {"question": "5 + 7 = ?", "choices": ["11", "13", "14", "12"], "answer": 3 },
+    {"question": "Currency of Japan?", "choices": ["Won", "Yen", "Rupee", "Dollar"], "answer": 1 },
+    {"question": "Largest mammal?", "choices": ["Blue Whale", "Elephant", "Giraffe", "Moose"], "answer": 0 },
+    {"question": "Sun rises in the ...", "choices": ["North", "West", "East", "South"], "answer": 2 },
+    {"question": "Boiling point of water?", "choices": ["50°C", "100°C", "212°C", "80°C"], "answer": 1 }
+]
